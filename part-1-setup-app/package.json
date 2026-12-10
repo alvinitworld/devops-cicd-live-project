@@ -1,0 +1,13 @@
+{
+  "name": "annai-tea-shop",
+  "version": "1.0.0",
+  "description": "Annai Tea Shop - DevOps Live Project Part 1",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
